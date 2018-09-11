@@ -1,0 +1,1 @@
+![](https://github.com/sboerner18/ICP/blob/master/ICP3/inputOutput.PNG?raw=true)
